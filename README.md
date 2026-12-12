@@ -14,15 +14,15 @@ x install bun
 
 ## Code insight
 
-Total: **6,710,024** lines of code across **88504** files in the top 5 languages.
+Total: **6,752,826** lines of code across **88180** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,350,423 | 235,526 | 163,657 | 20266 |
-| Rust | 2,106,951 | 83,478 | 166,879 | 5208 |
-| JavaScript | 1,264,215 | 94,455 | 81,269 | 54170 |
-| Json | 360,007 | 0 | 62 | 8293 |
-| Cpp | 200,090 | 19,796 | 28,205 | 567 |
+| TypeScript | 2,373,505 | 236,928 | 164,380 | 20314 |
+| Rust | 2,136,114 | 84,077 | 168,837 | 5242 |
+| JavaScript | 1,265,694 | 94,547 | 81,331 | 54191 |
+| Json | 360,257 | 0 | 62 | 8295 |
+| C | 197,014 | 80,217 | 18,880 | 138 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **6,710,024** lines of code across **88504** files in the top 5 languages
 ## Release
 
 - **Latest**: `bun-v1.4.5` (2026-11-19)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 97,443 · **Forks**: 5,244 · **Open issues**: 19,645 · **Contributors**: 912
+- **Stars**: 97,348 · **Forks**: 5,221 · **Open issues**: 19,656 · **Contributors**: 912
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 11521 · **Open PRs**: 2078 · **Closed issues**: 17338 · **Open issues**: 2307 · **Commits**: 19104
+- **Releases**: 220 · **Merged PRs**: 11527 · **Open PRs**: 2034 · **Closed issues**: 17373 · **Open issues**: 2283 · **Commits**: 19110
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 449 | 631 | 88 | 268 | 766 |
-| last60d | 2026-10-12 | 2 | 705 | 1288 | 306 | 639 | 1117 |
-| 90d | 2026-09-12 | 3 | 1035 | 1506 | 789 | 822 | 1583 |
-| last180d | 2026-06-14 | 6 | 3323 | 1902 | 1675 | 1044 | 4665 |
-| 360d | 2025-12-16 | 16 | 4767 | 2031 | 3397 | 1298 | 7094 |
-| last720d | 2024-12-21 | 49 | 7223 | 2078 | 8203 | 1714 | 7838 |
+| 30d | 2026-11-12 | 1 | 448 | 581 | 91 | 262 | 781 |
+| last60d | 2026-10-13 | 2 | 688 | 1238 | 321 | 616 | 1132 |
+| 90d | 2026-09-13 | 3 | 1019 | 1447 | 797 | 805 | 1598 |
+| last180d | 2026-06-15 | 6 | 3306 | 1854 | 1692 | 1029 | 4680 |
+| 360d | 2025-12-17 | 16 | 4767 | 1987 | 3412 | 1282 | 7109 |
+| last720d | 2024-12-22 | 48 | 7226 | 2034 | 8223 | 1696 | 7837 |
 
 ## Release assets
 
@@ -98,6 +98,17 @@ Total: **6,710,024** lines of code across **88504** files in the top 5 languages
 | [SHASUMS256.txt](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/SHASUMS256.txt) | 3.4 KiB | `other` |
 | [SHASUMS256.txt.asc](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/SHASUMS256.txt.asc) | 3.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/bun). **16** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.4.5` | ✅ latest |
+| Homebrew | `1.4.5` | ✅ latest |
+| Nix unstable | `1.4.5` | ✅ latest |
+| openSUSE Tumbleweed | `1.4.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bun` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +118,4 @@ Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:22:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:14:07Z._
