@@ -14,14 +14,14 @@ x install bun
 
 ## Code insight
 
-Total: **6,877,654** lines of code across **89211** files in the top 5 languages.
+Total: **6,895,873** lines of code across **89233** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,403,543 | 236,792 | 165,563 | 20432 |
-| Rust | 2,216,501 | 86,255 | 176,490 | 5537 |
-| JavaScript | 1,277,185 | 94,901 | 81,832 | 54787 |
-| Json | 360,709 | 0 | 62 | 8316 |
+| TypeScript | 2,415,985 | 237,188 | 166,008 | 20439 |
+| Rust | 2,220,917 | 86,338 | 176,714 | 5539 |
+| JavaScript | 1,278,155 | 94,954 | 81,868 | 54800 |
+| Json | 360,726 | 0 | 62 | 8316 |
 | C | 197,170 | 80,235 | 18,899 | 139 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **6,877,654** lines of code across **89211** files in the top 5 languages
 ## Release
 
 - **Latest**: `bun-v1.4.5` (2026-11-19)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 97,322 · **Forks**: 5,233 · **Open issues**: 19,693 · **Contributors**: 913
+- **Stars**: 97,332 · **Forks**: 5,233 · **Open issues**: 19,700 · **Contributors**: 913
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 11721 · **Open PRs**: 1971 · **Closed issues**: 17476 · **Open issues**: 2217 · **Commits**: 19304
+- **Releases**: 220 · **Merged PRs**: 11754 · **Open PRs**: 1981 · **Closed issues**: 17509 · **Open issues**: 2191 · **Commits**: 19337
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 509 | 546 | 104 | 251 | 768 |
-| last60d | 2026-10-17 | 2 | 812 | 1121 | 291 | 572 | 1286 |
-| 90d | 2026-09-17 | 3 | 1102 | 1373 | 751 | 791 | 1694 |
-| last180d | 2026-06-19 | 6 | 3462 | 1791 | 1701 | 1019 | 4864 |
-| 360d | 2025-12-21 | 15 | 4944 | 1923 | 3439 | 1260 | 7336 |
-| last720d | 2024-12-26 | 48 | 7410 | 1971 | 8265 | 1651 | 8021 |
+| 30d | 2026-11-17 | 1 | 513 | 561 | 107 | 247 | 824 |
+| last60d | 2026-10-18 | 2 | 829 | 1125 | 299 | 561 | 1342 |
+| 90d | 2026-09-18 | 3 | 1124 | 1385 | 720 | 784 | 1750 |
+| last180d | 2026-06-20 | 6 | 3489 | 1801 | 1715 | 1006 | 4920 |
+| 360d | 2025-12-22 | 15 | 4976 | 1933 | 3456 | 1243 | 7392 |
+| last720d | 2024-12-27 | 48 | 7437 | 1981 | 8283 | 1630 | 8047 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:22:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:12:36Z._
