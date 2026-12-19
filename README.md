@@ -14,15 +14,15 @@ x install bun
 
 ## Code insight
 
-Total: **6,910,021** lines of code across **89410** files in the top 5 languages.
+Total: **6,931,725** lines of code across **89459** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,423,368 | 237,336 | 166,355 | 20473 |
-| Rust | 2,226,098 | 86,189 | 176,951 | 5540 |
-| JavaScript | 1,279,227 | 94,962 | 81,904 | 54920 |
-| Json | 360,791 | 0 | 62 | 8338 |
-| C | 197,176 | 80,244 | 18,904 | 139 |
+| TypeScript | 2,434,181 | 237,740 | 166,792 | 20495 |
+| Rust | 2,234,942 | 86,299 | 177,681 | 5564 |
+| JavaScript | 1,280,027 | 94,978 | 81,957 | 54923 |
+| Json | 360,829 | 0 | 62 | 8338 |
+| C | 197,191 | 80,245 | 18,906 | 139 |
 
 ## Source
 
@@ -32,71 +32,71 @@ Total: **6,910,021** lines of code across **89410** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `bun-v1.4.5` (2026-11-19)
-- **Last commit**: 2026-12-18
+- **Latest**: `bun-v1.5.0` (2026-12-18)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 97,349 · **Forks**: 5,238 · **Open issues**: 19,717 · **Contributors**: 913
+- **Stars**: 97,384 · **Forks**: 5,243 · **Open issues**: 19,758 · **Contributors**: 913
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 11790 · **Open PRs**: 2005 · **Closed issues**: 17525 · **Open issues**: 2192 · **Commits**: 19373
+- **Releases**: 221 · **Merged PRs**: 11820 · **Open PRs**: 2013 · **Closed issues**: 17566 · **Open issues**: 2192 · **Commits**: 19403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 542 | 575 | 106 | 255 | 872 |
-| last60d | 2026-10-19 | 2 | 861 | 1133 | 296 | 569 | 1390 |
-| 90d | 2026-09-19 | 3 | 1152 | 1409 | 679 | 790 | 1798 |
-| last180d | 2026-06-21 | 6 | 3518 | 1823 | 1710 | 1014 | 4968 |
-| 360d | 2025-12-23 | 15 | 5010 | 1957 | 3451 | 1255 | 7440 |
-| last720d | 2024-12-28 | 48 | 7468 | 2005 | 8287 | 1638 | 8080 |
+| 30d | 2026-11-19 | 2 | 560 | 594 | 117 | 273 | 906 |
+| last60d | 2026-10-20 | 3 | 881 | 1140 | 307 | 581 | 1424 |
+| 90d | 2026-09-20 | 4 | 1173 | 1417 | 701 | 802 | 1832 |
+| last180d | 2026-06-22 | 7 | 3532 | 1831 | 1726 | 1024 | 5002 |
+| 360d | 2025-12-24 | 16 | 5039 | 1964 | 3474 | 1266 | 7474 |
+| last720d | 2024-12-29 | 49 | 7496 | 2013 | 8318 | 1638 | 8108 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [bun-darwin-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64-profile.zip) | 177.8 MiB | `native/darwin/arm64` |
-| [bun-darwin-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip) | 38.0 MiB | `native/darwin/arm64` |
-| [bun-darwin-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64-baseline-profile.zip) | 190.4 MiB | `native/darwin/x64` |
-| [bun-darwin-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64-baseline.zip) | 41.5 MiB | `native/darwin/x64` |
-| [bun-darwin-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64-profile.zip) | 190.4 MiB | `native/darwin/x64` |
-| [bun-darwin-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64.zip) | 41.5 MiB | `native/darwin/x64` |
-| [bun-freebsd-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-aarch64-profile.zip) | 186.4 MiB | `other` |
-| [bun-freebsd-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-aarch64.zip) | 47.1 MiB | `other` |
-| [bun-freebsd-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-x64-baseline-profile.zip) | 184.4 MiB | `other` |
-| [bun-freebsd-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-x64-baseline.zip) | 47.1 MiB | `other` |
-| [bun-freebsd-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-x64-profile.zip) | 184.4 MiB | `other` |
-| [bun-freebsd-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-freebsd-x64.zip) | 47.1 MiB | `other` |
-| [bun-linux-aarch64-android-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64-android-profile.zip) | 402.3 MiB | `native/linux/arm64` |
-| [bun-linux-aarch64-android.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64-android.zip) | 46.7 MiB | `native/linux/arm64` |
-| [bun-linux-aarch64-musl-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64-musl-profile.zip) | 195.7 MiB | `native/linux/arm64/musl` |
-| [bun-linux-aarch64-musl.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64-musl.zip) | 45.7 MiB | `native/linux/arm64/musl` |
-| [bun-linux-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64-profile.zip) | 216.9 MiB | `native/linux/arm64` |
-| [bun-linux-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64.zip) | 48.8 MiB | `native/linux/arm64` |
-| [bun-linux-x64-android-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-android-baseline-profile.zip) | 403.9 MiB | `other` |
-| [bun-linux-x64-android-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-android-baseline.zip) | 48.9 MiB | `other` |
-| [bun-linux-x64-android-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-android-profile.zip) | 403.9 MiB | `other` |
-| [bun-linux-x64-android.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-android.zip) | 48.9 MiB | `other` |
-| [bun-linux-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-baseline-profile.zip) | 219.3 MiB | `other` |
-| [bun-linux-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-baseline.zip) | 49.0 MiB | `other` |
-| [bun-linux-x64-musl-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-musl-baseline-profile.zip) | 194.2 MiB | `other` |
-| [bun-linux-x64-musl-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-musl-baseline.zip) | 46.0 MiB | `other` |
-| [bun-linux-x64-musl-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-musl-profile.zip) | 194.2 MiB | `other` |
-| [bun-linux-x64-musl.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-musl.zip) | 46.0 MiB | `other` |
-| [bun-linux-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-profile.zip) | 219.3 MiB | `other` |
-| [bun-linux-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip) | 49.0 MiB | `other` |
-| [bun-windows-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-aarch64-profile.zip) | 231.0 MiB | `native/win/arm64` |
-| [bun-windows-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-aarch64.zip) | 46.8 MiB | `native/win/arm64` |
-| [bun-windows-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline-profile.zip) | 271.3 MiB | `native/win/x64` |
-| [bun-windows-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline.zip) | 51.9 MiB | `native/win/x64` |
-| [bun-windows-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-profile.zip) | 271.3 MiB | `native/win/x64` |
-| [bun-windows-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64.zip) | 51.9 MiB | `native/win/x64` |
-| [SHASUMS256.txt](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/SHASUMS256.txt) | 3.4 KiB | `other` |
-| [SHASUMS256.txt.asc](https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/SHASUMS256.txt.asc) | 3.6 KiB | `other` |
+| [bun-darwin-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64-profile.zip) | 273.0 MiB | `native/darwin/arm64` |
+| [bun-darwin-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip) | 64.7 MiB | `native/darwin/arm64` |
+| [bun-darwin-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64-baseline-profile.zip) | 286.2 MiB | `native/darwin/x64` |
+| [bun-darwin-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64-baseline.zip) | 69.3 MiB | `native/darwin/x64` |
+| [bun-darwin-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64-profile.zip) | 286.2 MiB | `native/darwin/x64` |
+| [bun-darwin-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64.zip) | 69.3 MiB | `native/darwin/x64` |
+| [bun-freebsd-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-aarch64-profile.zip) | 258.2 MiB | `other` |
+| [bun-freebsd-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-aarch64.zip) | 71.4 MiB | `other` |
+| [bun-freebsd-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-x64-baseline-profile.zip) | 263.1 MiB | `other` |
+| [bun-freebsd-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-x64-baseline.zip) | 75.1 MiB | `other` |
+| [bun-freebsd-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-x64-profile.zip) | 263.1 MiB | `other` |
+| [bun-freebsd-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-freebsd-x64.zip) | 75.1 MiB | `other` |
+| [bun-linux-aarch64-android-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64-android-profile.zip) | 259.0 MiB | `native/linux/arm64` |
+| [bun-linux-aarch64-android.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64-android.zip) | 72.6 MiB | `native/linux/arm64` |
+| [bun-linux-aarch64-musl-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64-musl-profile.zip) | 244.0 MiB | `native/linux/arm64/musl` |
+| [bun-linux-aarch64-musl.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64-musl.zip) | 66.3 MiB | `native/linux/arm64/musl` |
+| [bun-linux-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64-profile.zip) | 264.6 MiB | `native/linux/arm64` |
+| [bun-linux-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64.zip) | 72.7 MiB | `native/linux/arm64` |
+| [bun-linux-x64-android-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-android-baseline-profile.zip) | 265.7 MiB | `other` |
+| [bun-linux-x64-android-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-android-baseline.zip) | 76.9 MiB | `other` |
+| [bun-linux-x64-android-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-android-profile.zip) | 265.7 MiB | `other` |
+| [bun-linux-x64-android.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-android.zip) | 76.9 MiB | `other` |
+| [bun-linux-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-baseline-profile.zip) | 268.3 MiB | `other` |
+| [bun-linux-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-baseline.zip) | 76.2 MiB | `other` |
+| [bun-linux-x64-musl-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-musl-baseline-profile.zip) | 244.3 MiB | `other` |
+| [bun-linux-x64-musl-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-musl-baseline.zip) | 69.0 MiB | `other` |
+| [bun-linux-x64-musl-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-musl-profile.zip) | 244.3 MiB | `other` |
+| [bun-linux-x64-musl.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-musl.zip) | 69.0 MiB | `other` |
+| [bun-linux-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64-profile.zip) | 268.3 MiB | `other` |
+| [bun-linux-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64.zip) | 76.2 MiB | `other` |
+| [bun-windows-aarch64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64-profile.zip) | 293.8 MiB | `native/win/arm64` |
+| [bun-windows-aarch64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64.zip) | 74.0 MiB | `native/win/arm64` |
+| [bun-windows-x64-baseline-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline-profile.zip) | 305.3 MiB | `native/win/x64` |
+| [bun-windows-x64-baseline.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline.zip) | 77.9 MiB | `native/win/x64` |
+| [bun-windows-x64-profile.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-profile.zip) | 305.3 MiB | `native/win/x64` |
+| [bun-windows-x64.zip](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip) | 77.9 MiB | `native/win/x64` |
+| [SHASUMS256.txt](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/SHASUMS256.txt) | 3.4 KiB | `other` |
+| [SHASUMS256.txt.asc](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/SHASUMS256.txt.asc) | 3.6 KiB | `other` |
 
 ## Improve this data
 
@@ -107,4 +107,4 @@ Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:14:04Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:27:02Z._
