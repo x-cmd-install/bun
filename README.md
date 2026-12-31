@@ -38,22 +38,22 @@ Total: **6,960,012** lines of code across **89657** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 97,658 · **Forks**: 5,306 · **Open issues**: 20,029 · **Contributors**: 913
+- **Stars**: 97,694 · **Forks**: 5,308 · **Open issues**: 20,054 · **Contributors**: 913
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 11874 · **Open PRs**: 2163 · **Closed issues**: 17700 · **Open issues**: 2329 · **Commits**: 19455
+- **Releases**: 221 · **Merged PRs**: 11874 · **Open PRs**: 2168 · **Closed issues**: 17700 · **Open issues**: 2354 · **Commits**: 19455
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 534 | 725 | 112 | 428 | 729 |
-| last60d | 2026-10-31 | 2 | 836 | 1167 | 255 | 694 | 1293 |
-| 90d | 2026-10-01 | 4 | 1109 | 1551 | 605 | 954 | 1674 |
-| last180d | 2026-07-03 | 7 | 3366 | 1971 | 1737 | 1196 | 4734 |
-| 360d | 2026-01-04 | 16 | 5066 | 2116 | 3527 | 1423 | 7459 |
-| last720d | 2025-01-09 | 48 | 7460 | 2163 | 8324 | 1783 | 8062 |
+| 30d | 2026-12-01 | 1 | 524 | 725 | 107 | 448 | 729 |
+| last60d | 2026-11-01 | 2 | 829 | 1155 | 251 | 712 | 1293 |
+| 90d | 2026-10-02 | 4 | 1102 | 1555 | 595 | 974 | 1674 |
+| last180d | 2026-07-04 | 7 | 3358 | 1975 | 1734 | 1220 | 4734 |
+| 360d | 2026-01-05 | 16 | 5064 | 2121 | 3521 | 1448 | 7459 |
+| last720d | 2025-01-10 | 48 | 7455 | 2168 | 8318 | 1807 | 8056 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:35:15Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:47:45Z._
