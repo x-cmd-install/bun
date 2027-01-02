@@ -38,22 +38,22 @@ Total: **6,991,754** lines of code across **90089** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 97,755 · **Forks**: 5,312 · **Open issues**: 20,066 · **Contributors**: 913
+- **Stars**: 97,777 · **Forks**: 5,317 · **Open issues**: 20,073 · **Contributors**: 913
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 11875 · **Open PRs**: 2177 · **Closed issues**: 17700 · **Open issues**: 2366 · **Commits**: 19456
+- **Releases**: 221 · **Merged PRs**: 11875 · **Open PRs**: 2191 · **Closed issues**: 17700 · **Open issues**: 2373 · **Commits**: 19456
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 491 | 721 | 106 | 451 | 730 |
-| last60d | 2026-11-02 | 2 | 827 | 1149 | 243 | 712 | 1294 |
-| 90d | 2026-10-03 | 4 | 1093 | 1555 | 583 | 983 | 1675 |
-| last180d | 2026-07-05 | 7 | 3340 | 1983 | 1732 | 1232 | 4735 |
-| 360d | 2026-01-06 | 16 | 5056 | 2130 | 3514 | 1459 | 7460 |
-| last720d | 2025-01-11 | 48 | 7447 | 2177 | 8302 | 1819 | 8047 |
+| 30d | 2026-12-03 | 1 | 476 | 724 | 104 | 453 | 730 |
+| last60d | 2026-11-03 | 2 | 822 | 1149 | 239 | 711 | 1294 |
+| 90d | 2026-10-04 | 4 | 1090 | 1562 | 577 | 982 | 1675 |
+| last180d | 2026-07-06 | 7 | 3323 | 1996 | 1729 | 1238 | 4735 |
+| 360d | 2026-01-07 | 16 | 5053 | 2144 | 3503 | 1466 | 7460 |
+| last720d | 2025-01-12 | 48 | 7438 | 2191 | 8295 | 1825 | 8035 |
 
 ## Release assets
 
@@ -98,6 +98,17 @@ Total: **6,991,754** lines of code across **90089** files in the top 5 languages
 | [SHASUMS256.txt](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/SHASUMS256.txt) | 3.4 KiB | `other` |
 | [SHASUMS256.txt.asc](https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/SHASUMS256.txt.asc) | 3.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **45** distros on [repology.org](https://repology.org/project/bun). **13** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.5.0` | ✅ latest |
+| Homebrew | `1.4.5` | ⚠️ outdated |
+| Nix unstable | `1.4.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.5.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bun` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +118,4 @@ Install metadata for bun lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:14:20Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:43:11Z._
