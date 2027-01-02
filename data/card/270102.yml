@@ -1,0 +1,327 @@
+about:
+  description: "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+  license: NOASSERTION
+  homepage: https://bun.com
+  head: 2d6f191
+  archived: false
+  latestVersion: "bun-v1.5.0"
+  latestRelease: "bun-v1.5.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:35:31Z
+timeline:
+  created: 2021-04-14
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-18
+  lastRelease: 2026-12-18
+  lastPrerelease: 
+popularity:
+  star: 97777
+  watcher: 684
+  fork: 5317
+  release: 221
+  contributor: 913
+  pullRequest: 30492
+  issue: 20073
+language:
+  Rust: 103621176
+  C++: 11628346
+  TypeScript: 10964750
+  Python: 1656831
+  JavaScript: 836202
+  C: 677035
+  Shell: 174421
+  CSS: 39615
+  Assembly: 31790
+  PowerShell: 29566
+  Dockerfile: 16186
+  Linker Script: 13909
+  Perl: 12592
+  Nix: 8021
+  Svelte: 7198
+  HTML: 3224
+  Makefile: 1213
+  MDX: 864
+totalBytes: 129722939
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 476
+    openPR: 724
+    closedIssue: 104
+    openIssue: 453
+    commit: 730
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 822
+    openPR: 1149
+    closedIssue: 239
+    openIssue: 711
+    commit: 1294
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 1090
+    openPR: 1562
+    closedIssue: 577
+    openIssue: 982
+    commit: 1675
+  last180d:
+    since: 2026-07-06
+    release: 7
+    mergedPR: 3323
+    openPR: 1996
+    closedIssue: 1729
+    openIssue: 1238
+    commit: 4735
+  last360d:
+    since: 2026-01-07
+    release: 16
+    mergedPR: 5053
+    openPR: 2144
+    closedIssue: 3503
+    openIssue: 1466
+    commit: 7460
+  last720d:
+    since: 2025-01-12
+    release: 48
+    mergedPR: 7438
+    openPR: 2191
+    closedIssue: 8295
+    openIssue: 1825
+    commit: 8035
+total:
+  release: 221
+  mergedPR: 11875
+  openPR: 2191
+  closedIssue: 17700
+  openIssue: 2373
+  commit: 19456
+---
+path: /home/runner/.x-repo/github.com/oven-sh/bun
+collectedAt: 2027-01-02T07:42:06Z
+loc:
+  TypeScript:
+    code: 2450074
+    comments: 238455
+    blanks: 167625
+    files: 20518
+  Rust:
+    code: 2280996
+    comments: 89756
+    blanks: 181698
+    files: 6037
+  JavaScript:
+    code: 1292297
+    comments: 95992
+    blanks: 83343
+    files: 55057
+  Json:
+    code: 360907
+    comments: 0
+    blanks: 62
+    files: 8338
+  C:
+    code: 197197
+    comments: 80247
+    blanks: 18906
+    files: 139
+  Cpp:
+    code: 182294
+    comments: 16809
+    blanks: 24994
+    files: 447
+  Python:
+    code: 65477
+    comments: 1552
+    blanks: 8216
+    files: 436
+  Css:
+    code: 54616
+    comments: 5139
+    blanks: 4130
+    files: 39
+  CHeader:
+    code: 46050
+    comments: 21520
+    blanks: 9865
+    files: 524
+  Jsx:
+    code: 14127
+    comments: 130
+    blanks: 115
+    files: 73
+  Tsx:
+    code: 8407
+    comments: 1383
+    blanks: 1069
+    files: 318
+  Toml:
+    code: 7681
+    comments: 400
+    blanks: 735
+    files: 1691
+  Swift:
+    code: 5776
+    comments: 258
+    blanks: 394
+    files: 5
+  WebAssembly:
+    code: 5747
+    comments: 128
+    blanks: 49
+    files: 35
+  Go:
+    code: 3883
+    comments: 48
+    blanks: 303
+    files: 20
+  Svelte:
+    code: 2403
+    comments: 3
+    blanks: 209
+    files: 120
+  Yaml:
+    code: 1963
+    comments: 51
+    blanks: 529
+    files: 61
+  Sh:
+    code: 1455
+    comments: 273
+    blanks: 218
+    files: 45
+  ModuleDef:
+    code: 1390
+    comments: 1
+    blanks: 364
+    files: 10
+  Zsh:
+    code: 1359
+    comments: 11
+    blanks: 184
+    files: 1
+  AssemblyGAS:
+    code: 1353
+    comments: 31
+    blanks: 66
+    files: 4
+  Html:
+    code: 823
+    comments: 15
+    blanks: 12
+    files: 26
+  Makefile:
+    code: 710
+    comments: 84
+    blanks: 178
+    files: 2
+  LinkerScript:
+    code: 704
+    comments: 8
+    blanks: 8
+    files: 4
+  Svg:
+    code: 643
+    comments: 0
+    blanks: 4
+    files: 37
+  Sql:
+    code: 553
+    comments: 31
+    blanks: 58
+    files: 7
+  Dockerfile:
+    code: 518
+    comments: 85
+    blanks: 73
+    files: 9
+  Fish:
+    code: 436
+    comments: 25
+    blanks: 48
+    files: 1
+  PowerShell:
+    code: 394
+    comments: 54
+    blanks: 61
+    files: 3
+  Protobuf:
+    code: 372
+    comments: 247
+    blanks: 101
+    files: 6
+  Perl:
+    code: 254
+    comments: 44
+    blanks: 37
+    files: 1
+  Bash:
+    code: 243
+    comments: 11
+    blanks: 28
+    files: 4
+  Nix:
+    code: 217
+    comments: 35
+    blanks: 25
+    files: 2
+  Autoconf:
+    code: 98
+    comments: 5
+    blanks: 17
+    files: 2
+  PostCss:
+    code: 95
+    comments: 0
+    blanks: 17
+    files: 1
+  Xml:
+    code: 92
+    comments: 1
+    blanks: 3
+    files: 12
+  Ini:
+    code: 53
+    comments: 28
+    blanks: 33
+    files: 2
+  Bitbake:
+    code: 46
+    comments: 14
+    blanks: 12
+    files: 4
+  Vue:
+    code: 42
+    comments: 0
+    blanks: 0
+    files: 12
+  Handlebars:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  ReScript:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 29745
+    blanks: 14573
+    files: 1976
+  Text:
+    code: 0
+    comments: 132801
+    blanks: 4270
+    files: 1290
+total:
+  code: 7065700
+  comments: 836147
+  blanks: 533059
+  files: 97321
+---
+
+---
